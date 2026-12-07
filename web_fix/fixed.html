@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Digihub</title>
+</head>
+
+<body>
+  <header>
+    <h1>Digihub Community</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="events" aria-labelledby="events-heading">
+      <h2 id="events-heading">Upcoming Events</h2>
+      <p>Join us for a <strong>free workshop <em>Someday!!</em></strong>.</p>
+      <figure>
+        <img src="media/digihubfix.jpg" alt = "Illustration of four volunteers standing side by side, each wearing a different coloured top" width="1376" height="768">
+        <figcaption>Meet the volunteers who run our events.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="hours-heading">
+      <h2 id="hours-heading">Opening Hours</h2>
+      <ul>
+        <li>Monday to Friday: 9am to 5pm</li>
+        <li>Saturday: 10am to 2pm</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <form action="/submit/contact" method="post">
+        <p>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" autocomplete="name">
+        </p>
+        <p>
+          <label for= "email">Email</label><br>
+          <input type= "email" id= "email" name= "email" autocomplete= "email">
+        </p>
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="4" cols="40"></textarea>
+        </p>
+        <p><button type="submit">Send</button></p>
+      </form>
+      <p>Or email <a href="mailto:info@example.com">info@example.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>&copy; 2026 Greenfield Community Centre</small></p>
+  </footer>
+</body>
+</html>
